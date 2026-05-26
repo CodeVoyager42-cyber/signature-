@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+keystore:
+  path: classpath:certs/keystore.p12
+  password: changeit
+  alias: mykey
+  type: PKCS12
+
